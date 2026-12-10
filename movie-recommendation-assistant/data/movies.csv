@@ -1,0 +1,101 @@
+movie_id,title,language,genres,year,rating,plot
+M001,The Silent Observatory,English,Drama|Mystery,2021,8.1,A quiet astronomer discovers a pattern in a distant signal that changes a small seaside town.
+M002,Monsoon on Meridian,English,Romance|Drama,2023,7.4,Two former friends meet during a storm and decide whether to rebuild the bond they abandoned.
+M003,Neon Circuit,English,Science Fiction|Action,2024,7.8,A delivery rider enters a virtual race to expose a surveillance network controlling the city.
+M004,The Glass Orchard,English,Drama|Mystery,2020,7.6,A conservator finds a coded diary hidden inside a century-old greenhouse.
+M005,Clockwork Harbour,English,Adventure|Mystery,2022,7.5,A young engineer follows an inventor's map beneath a fog-covered harbour.
+M006,Last Train to Bellwood,English,Thriller|Drama,2021,7.9,Strangers trapped aboard an overnight train must uncover why one passenger vanished.
+M007,Sunday at Lavender Lane,English,Comedy|Romance,2023,7.3,A baker and a shy florist accidentally compete for the same shopfront.
+M008,The Paper Kingdom,English,Animation|Family|Adventure,2022,8.0,A child folds a paper kingdom where kindness changes every obstacle.
+M009,Midnight Library of Ideas,English,Fantasy|Comedy,2024,7.7,A librarian opens a door each night and finds a world shaped by unfinished stories.
+M010,Red Horizon,English,Action|Thriller,2023,7.6,An emergency pilot races across a desert after a warning reaches the wrong base.
+M011,Velvet Verdict,Hindi,Drama|Legal,2021,8.0,A young lawyer challenges a powerful family while confronting her mentor's past.
+M012,Chai at Sunrise,Hindi,Romance|Comedy|Drama,2022,7.5,A radio host and a travel writer exchange anonymous letters at a small station.
+M013,Shadow of the Himalaya,Hindi,Adventure|Thriller,2024,7.8,Three climbers discover a hidden trail and the secret protecting a mountain village.
+M014,Ghar Ki Muskaan,Hindi,Family|Drama|Comedy,2020,7.2,Four siblings turn an abandoned family home into a community arts space.
+M015,Raag in the Rain,Hindi,Musical|Romance|Drama,2023,7.7,A concert violinist and a street drummer create a performance that changes both lives.
+M016,Matter of Courage,Hindi,Action|Drama,2022,7.6,A rookie firefighter leads a rescue after a factory fire threatens a neighborhood.
+M017,Notes from Varanasi,Hindi,Drama|Mystery,2021,7.9,A photographer receives old postcards that point toward a forgotten friendship.
+M018,The Colour of Hope,Hindi,Family|Comedy,2024,7.4,A retired teacher organizes a colourful school contest for an isolated village.
+M019,Seventh Signal,Hindi,Science Fiction|Thriller,2023,8.2,Engineers receive a repeating message from a research station that officially closed years ago.
+M020,Streetlight Dreams,Hindi,Romance|Drama|Music,2022,7.3,A singer balances a steady job and an unexpected chance to perform in the city.
+M021,The Coastal Case,Tamil,Crime|Thriller|Drama,2023,8.1,A district officer investigates a fishing community mystery without trusting official accounts.
+M022,Velicham's Notebook,Tamil,Drama|Romance,2021,7.6,A software developer rebuilds an old library and falls for its determined caretaker.
+M023,Crimson Tide,Tamil,Action|Thriller,2024,7.7,A coast guard unit pursues smugglers during the worst cyclone of the decade.
+M024,Kadal Patham,Tamil,Family|Drama,2020,7.5,A grandmother records family stories for her grandchildren before the monsoon season.
+M025,Algorithm of Joy,Tamil,Comedy|Science Fiction,2023,7.4,A curious engineer creates an app that predicts small acts of kindness.
+M026,The Last Bus,Tamil,Drama|Mystery|Thriller,2022,7.8,A late bus passenger notices that every road sign leads to the same abandoned stop.
+M027,Paravai Nights,Tamil,Romance|Musical|Drama,2024,7.5,Two stage performers hide their identities while preparing for a major show.
+M028,Hidden Temple,Tamil,Adventure|Mystery,2021,7.9,A history student follows inscriptions to protect a temple's real purpose.
+M029,The Green Ladder,Tamil,Comedy|Family,2023,7.2,Neighbors cooperate to turn a narrow alley into a rooftop garden.
+M030,Digital Ghost,Tamil,Science Fiction|Thriller|Crime,2024,8.0,A cybersecurity intern traces a ghost account linked to a missing broadcaster.
+M031,The Blue Bicycle,Telugu,Drama|Family,2022,7.7,A young mechanic saves for a bicycle while caring for his younger siblings.
+M032,Komaram's Secret,Telugu,Adventure|Action,2023,8.0,A guide and a journalist search for a valley known only through folk songs.
+M033,Second Chance Cafe,Telugu,Romance|Comedy|Drama,2021,7.4,An anxious chef returns home to reopen the cafe her family once loved.
+M034,The Thunder Plan,Telugu,Action|Thriller,2024,7.6,A transport officer must stop a train during a severe weather emergency.
+M035,Kolam of Stars,Telugu,Fantasy|Family|Adventure,2022,7.8,A child follows patterns drawn by her grandfather into an imaginary world.
+M036,Proof of Innocence,Telugu,Legal|Drama|Thriller,2023,8.1,A public defender proves a construction worker was framed through a discarded ledger.
+M037,Monsoon Radio,Telugu,Comedy|Romance|Music,2020,7.3,An unlikely radio duo helps lonely callers while pretending to be apart.
+M038,The Silent River,Telugu,Drama|Mystery,2024,7.9,A flood reveals an abandoned riverboat connected to a local disappearance.
+M039,Firefly District,Telugu,Science Fiction|Drama,2022,7.6,Residents of a city district use tiny lights to fight a surveillance blackout.
+M040,Family Frame,Telugu,Comedy|Family|Drama,2023,7.5,A photographer gathers his eccentric relatives for one final family portrait.
+M041,The Autumn Table,Korean,Drama|Romance,2023,8.2,A chef and a novelist find common ground in a quiet countryside restaurant.
+M042,Winter Glass,Korean,Thriller|Mystery,2021,7.9,A translator suspects that a glass artist's paintings reveal a hidden crime.
+M043,Pixel Planet,Korean,Animation|Science Fiction|Adventure,2024,8.0,A stranded virtual explorer helps lost players find their way home.
+M044,The Small Revolver,Korean,Crime|Drama|Thriller,2022,7.7,A detective reopens a case involving a missing key and a retired bookmaker.
+M045,Cloud Garden,Korean,Fantasy|Romance|Drama,2023,7.8,Two strangers meet in a rooftop garden that appears only on rainy nights.
+M046,Midnight Marathon,Korean,Comedy|Sport,2024,7.4,A nighttime running club trains for a race that one member must keep secret.
+M047,The Silent Code,Korean,Science Fiction|Mystery,2022,8.1,A cryptographer notices that emergency alerts contain a pattern from an old language.
+M048,Paper Airplane,Korean,Family|Drama|Animation,2021,7.6,A young aviator builds an impossible paper aircraft for a festival.
+M049,Harbour No. 9,Korean,Action|Thriller|Crime,2023,7.8,An inspector and a dockworker race to prevent a cargo ship from changing course.
+M050,Goodbye in Spring,Korean,Romance|Drama|Music,2024,7.7,A pianist and a florist plan a farewell concert during cherry blossom season.
+M051,Island of Lanterns,Japanese,Animation|Fantasy|Family,2023,8.3,A lantern maker's apprentice sails toward an island that appears once a year.
+M052,The Seventh Platform,Japanese,Thriller|Mystery|Drama,2021,7.9,A station announcer hears a final warning for a train that has not yet arrived.
+M053,Under Cherry Weather,Japanese,Romance|Drama,2022,7.6,A student and a gardener preserve memories before leaving their hometown.
+M054,Steel Cartographer,Japanese,Science Fiction|Adventure,2024,7.8,A mapmaker explores artificial islands that shift according to the sea.
+M055,Kitchen Moon,Japanese,Comedy|Family|Drama,2023,7.5,A school cook turns a temporary kitchen into a place where rivals become friends.
+M056,The Quiet Samurai,Japanese,Action|Drama|Historical,2021,7.7,A retired guard protects an apprentice in a city facing political change.
+M057,Archive of Rain,Japanese,Drama|Mystery|Romance,2024,7.9,An archivist discovers love letters hidden in weather reports.
+M058,Forest in the Radio,Japanese,Fantasy|Adventure|Family,2022,7.6,A radio operator hears children calling from a forest that vanished from maps.
+M059,Parallel Lunch,Japanese,Science Fiction|Comedy,2023,7.4,Two office workers exchange lunches with alternate versions of themselves.
+M060,The Long Goodnight,Japanese,Crime|Thriller|Drama,2024,8.0,A taxi driver follows a disappearing route through a city under overnight lockdown.
+M061,The Amber Garden,Malayalam,Drama|Mystery,2022,8.2,A botanist returns to a hill garden and uncovers the reason for a family feud.
+M062,Sea of Letters,Malayalam,Romance|Drama,2021,7.8,A postman and a schoolteacher exchange letters about a fading coastal village.
+M063,The Last Homestead,Malayalam,Adventure|Drama,2023,7.7,A villager leads a difficult journey to protect endangered farmland.
+M064,Monsoon Witness,Malayalam,Crime|Thriller,2024,8.1,A journalist investigates a missing witness during one of the city's worst floods.
+M065,Little Lighthouse,Malayalam,Family|Comedy|Drama,2022,7.5,An elderly lighthouse keeper trains a mischievous child to care for the coast.
+M066,Code of the Forest,Malayalam,Science Fiction|Adventure|Thriller,2023,7.9,Researchers enter a forest network to stop a machine wildfire.
+M067,The Listening Room,Malayalam,Drama|Music|Mystery,2020,7.6,A sound engineer recreates a lost concert from rooms that retain old echoes.
+M068,Full Moon Dosa,Malayalam,Comedy|Romance|Family,2024,7.4,A street vendor and a science teacher compete in a food festival.
+M069,The Missing Compass,Malayalam,Adventure|Mystery|Family,2021,7.8,Friends follow old compass marks across an island to save a community library.
+M070,Silent Tide,Malayalam,Drama|Thriller,2023,8.0,A fishing family confronts betrayal after a stranger arrives after sunset.
+M071,The North Window,Bengali,Drama|Romance,2021,7.7,A writer rents a room overlooking a railway line and befriends its solitary guard.
+M072,Riverside Orchestra,Bengali,Musical|Drama|Comedy,2023,7.6,A retired conductor assembles an orchestra from people who have never played together.
+M073,The Clay Map,Bengali,Adventure|Mystery|Family,2022,7.8,Two cousins recreate a clay map that reveals a forgotten neighborhood.
+M074,Smoke Over Burdwan,Bengali,Crime|Thriller|Drama,2024,8.0,A crime reporter follows a document through old factories and crowded markets.
+M075,Small Planet,Bengali,Science Fiction|Family|Comedy,2023,7.5,Children build a tiny model planet and discover that it responds to their decisions.
+M076,After the Rehearsal,Bengali,Drama|Music|Romance,2020,7.4,A stage actor returns home to direct a play before an important family farewell.
+M077,The Seventh Door,Bengali,Fantasy|Mystery|Thriller,2024,7.9,An apartment resident discovers that a locked door opens onto another era.
+M078,Green Margins,Bengali,Comedy|Family|Drama,2022,7.3,A bank clerk starts a small garden in a difficult urban neighborhood.
+M079,Between the Lines,Bengali,Legal|Drama|Mystery,2023,8.1,A clerk finds a mistaken verdict and risks everything to correct the record.
+M080,Saltwater Lantern,Bengali,Adventure|Drama,2021,7.6,A boat team searches for a lost lighthouse before a major storm.
+M081,The Desert Ledger,Marathi,Drama|Crime|Mystery,2023,7.9,A village accountant uncovers a pattern of false records in a drought region.
+M082,Sunday Match,Marathi,Comedy|Sport|Family,2022,7.5,A village football team trains a new coach who knows almost nothing about the game.
+M083,Shadows on the Hill,Marathi,Thriller|Drama,2024,8.0,A forest officer protects a remote school from a suspicious land survey.
+M084,The Red Umbrella,Marathi,Romance|Comedy|Drama,2021,7.4,A teacher and a weatherman share an umbrella and a difficult family secret.
+M085,Stars Above Pawna,Marathi,Science Fiction|Romance,2023,7.7,Two engineers receive a mysterious night signal from a hill observatory.
+M086,The Workshop,Marathi,Family|Drama|Comedy,2020,7.5,Relatives renovate an old metal workshop to keep their shared childhood memory.
+M087,Nocturne Road,Marathi,Crime|Thriller|Mystery,2024,7.8,A night courier sees the same stranger at every address on his route.
+M088,Festival of Kites,Marathi,Animation|Family|Adventure,2022,7.6,A young kite builder enters a contest held above a sleeping town.
+M089,The Last Bell,Marathi,Drama|History|Music,2023,8.1,A school caretaker preserves a community archive after the school closes.
+M090,Parallel Pours,Marathi,Comedy|Romance|Science Fiction,2024,7.4,A cafe menu sends customers back to the exact day they loved most.
+M091,The Mountain Message,Punjabi,Adventure|Drama|Family,2022,7.8,A mountain post runner carries a message that must reach a distant border village.
+M092,Fields of Laughter,Punjabi,Comedy|Family|Romance,2023,7.5,Two neighboring farms compete in a wedding contest and form an unlikely friendship.
+M093,Amber City,Punjabi,Crime|Thriller|Action,2024,7.9,A transport union driver exposes a counterfeit registration network.
+M094,The River Singer,Punjabi,Musical|Drama|Romance,2021,7.6,A folk singer leaves home after discovering his grandfather's unfinished song.
+M095,Orbit of Us,Punjabi,Science Fiction|Romance|Drama,2023,7.7,A communications engineer keeps watch for a returning satellite and a lost love.
+M096,The Tiny Courtyard,Punjabi,Comedy|Family|Drama,2020,7.4,A crowded household transforms a courtyard for an annual neighborhood celebration.
+M097,Signal from Sui,Punjabi,Mystery|Thriller|Drama,2024,7.8,A radio technician finds a distress call from an area without known transmitters.
+M098,Golden Stitch,Punjabi,Romance|Drama|Comedy,2022,7.5,A textile designer and a tailor collaborate without revealing their families' rivalry.
+M099,The Northern Trail,Punjabi,Adventure|Action|Thriller,2023,7.9,A rescue team crosses a frozen trail to reach travellers trapped by a landslide.
+M100,Home in Every Light,Punjabi,Drama|Family,2024,7.8,A group of former classmates restores the house where their community once gathered.
