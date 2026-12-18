@@ -2,12 +2,12 @@
 
 
 ## Course Details
-- **Name:** Lavanya Kannan
+- **Name:** Lavanya K
 - **Register Number:** 44130708
 - **Course:** - Generative AI
 - **Training:** SIST Phase 3 – AI Training
 
-## Skills Learned
+## **Skills Learned**
 
 Through this training, I have explored and practised:
 
@@ -38,6 +38,20 @@ An individual mini-project developed as part of my AI training to explore practi
 ## Learning Outcome
 
 This training helped me understand how to use AI tools effectively, improve my problem-solving approach, debug code, create useful prompts, and apply AI concepts through practical projects.
+
+## Skills Learned
+
+During my Generative AI training, I learned and practised:
+
+- Prompt Engineering and prompt optimization.
+- Writing effective AI prompts.
+- AI-assisted coding and debugging.
+- Using Generative AI tools for productivity.
+- Summarizing information using AI.
+- Drafting professional emails using AI.
+- Creating presentation outlines using AI.
+- Developing AI-powered applications.
+- Problem-solving and critical thinking.
 
 ---
 
